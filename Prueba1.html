@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Fromulario comentado</title>
+</head>
+<body>
+    <form action='/subir' method='POST' enctype='multipart/form-data' target="_self">
+        <label for="user">Usuaro</label>
+        <input id="user" name="user" type="text" required placeholder="Tu usuario" autocomplete="username">
+        <br></br>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="username" placeholder="nombre@dominio.es">
+        <br></br>
+        <label for="age">Edad</label>
+        <input id="age" name="age" type="number" min="0" max="110" step="1">
+        <br></br>
+        <label for="turn">Turno preferido</label>
+        <input id="turn" name="turn" type="text">
+        <br></br>
+        <label><input type="checkbox" name="boletin" value="si">Recibir boletin</label>
+        <br></br>
+        <label for="pais">Pais</label>
+        <select id="pais" name="pais" required>
+            <optgroup label="Europa">
+                <option value="es">España</option>
+                <option value="fr">Francia</option>
+            </optgroup>
+            <optgroup label="America">
+                <option value="mx">Mexico</option>
+                <option value="br">Brasil</option>
+            </optgroup>
+        </select>
+
+        <br></br>
+        <label for="bio">Bio</label>
+        <textarea id="bio" name="bio" rows="4" maxlength="200" placeholder="Cuentanos algo de ti"></textarea>
+        <br></br>
+
+        <label for="ciudad">Ciudad</label>
+        <input id="ciudad" name="ciudad" list="sugerencias-ciudad" placeholder="Escribe Ciudad">
+            <datalist id="sugerencias-ciudad">
+                <option value="Madrid"></option>
+                <option value="Barcelona"></option>
+                <option value="Sevilla"></option>
+            </datalist>
+        <br></br> 
+        <fieldset>
+            <legend>Preferencias</legend>
+            <label><input type="checkbox" name="boletin" value="si">Recibir boletin</label>
+            <br></br>
+            <label><input type="checkbox" name="ofertas" value="si">Recibir ofertas</label>
+        </fieldset>
+
+        <label for="avatar">Avatar (PNG/JPG)</label>
+        <input type="file" name="avatar" id="avatar" accept="image/png, image/jpeg" required>
+        <br></br>
+        <button type="reset">Limpiar</button>
+        <button type="submit">Enviar</button>
+
+    </form
+</body>
+</html>
